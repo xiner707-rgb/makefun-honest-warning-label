@@ -7,7 +7,7 @@ names with MAKEFUN_OUTPUT_DIR (mounted at /output in the grader).
 
 import os
 
-LINE = "Warning: This human runs on caffeine, complains daily, and should not be operated before 9 AM or after bad news."
+LINE = "Warning: runs on caffeine and spite, says 'I'm fine' loudest when least fine, and its warranty voids the moment anyone says 'we need to talk.'"
 
 
 def main() -> None:
